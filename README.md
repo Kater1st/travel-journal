@@ -11,7 +11,7 @@ This project helped me understand how mobile applications differ from web and ba
 
 🎥 Software Demo Video
 
-Software Demo Video URL : 
+Software Demo Video URL :  https://youtu.be/QyZKMSDudss
 
 The video demonstrates:
 
