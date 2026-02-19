@@ -1,50 +1,202 @@
-# Welcome to your Expo app 👋
+📱 Travel Journal Mobile App
+Overview
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+As a software engineer, I am continuously expanding my ability to build real-world applications across multiple platforms. In this module, I developed a cross-platform mobile application using React Native and Expo to strengthen my understanding of mobile architecture, user interaction, navigation, and device integration.
 
-## Get started
+The Travel Journal app allows users to create and store travel entries that include a photo, location, and personal notes. The application demonstrates navigation between screens, integration with phone hardware (camera and GPS), persistent local storage, and responsive UI components.
 
-1. Install dependencies
+This project helped me understand how mobile applications differ from web and backend systems, particularly in handling device permissions, state management, and asynchronous operations.
 
-   ```bash
-   npm install
-   ```
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
+🎥 Software Demo Video
 
-In the output, you'll find options to open the app in a
+Software Demo Video URL : 
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+The video demonstrates:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+App installation via APK
 
-## Get a fresh project
+Navigation between screens
 
-When you're ready, run:
+Adding journal entries
 
-```bash
-npm run reset-project
-```
+Capturing a photo using the camera
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Retrieving device location
 
-## Learn more
+Persisting data between sessions
 
-To learn more about developing your project with Expo, look at the following resources:
+Code walkthrough and architecture explanation
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
-## Join the community
+📱 Mobile App Description
+Platform Used
 
-Join our community of developers creating universal apps.
+React Native with Expo (Cross-platform: Android & iOS compatible)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+How to Run the App (Development Mode)
+
+Install dependencies:
+
+npm install
+
+Start Expo:
+
+npx expo start
+
+Run on:
+
+Android Emulator
+
+Physical Android device (via Expo Go)
+
+Or build APK using:
+
+eas build --platform android
+APK Installation
+
+An Android APK was generated using Expo EAS Build and installed successfully on a physical Android device for testing.
+
+
+🚀 Features
+
+Multi-screen navigation (Home & Add Entry)
+
+Camera integration
+
+Location services (GPS)
+
+Local data persistence using AsyncStorage
+
+Interactive user inputs
+
+List rendering of saved entries
+
+Error handling for permissions
+
+Clean component structure
+
+
+📦 Architecture
+
+The project is structured as follows:
+
+mobile-app/
+│
+├── AppEntry.js
+├── screens/
+│   ├── HomeScreen.js
+│   ├── AddEntryScreen.js
+│
+├── components/
+│   ├── EntryItem.js
+│
+├── services/
+│   ├── storage.js
+│
+└── assets/
+Key Concepts Used
+
+Functional Components
+
+React Hooks (useState, useEffect)
+
+Navigation (React Navigation)
+
+Async/Await
+
+Expo Camera API
+
+Expo Location API
+
+AsyncStorage for persistence
+
+
+📲 Device Integration
+
+The application integrates with:
+
+📷 Camera (capture images)
+
+📍 Location services (retrieve coordinates)
+
+💾 Local Storage (data persists after closing app)
+
+Permissions are requested dynamically when needed.
+
+🛠 Development Environment
+
+Visual Studio Code
+
+Node.js
+
+Expo CLI
+
+EAS Build
+
+Android Emulator
+
+Physical Android Device (APK testing)
+
+Programming Language:
+
+JavaScript (React Native)
+
+Libraries Used:
+
+React Native
+
+Expo
+
+React Navigation
+
+AsyncStorage
+
+Expo Camera
+
+Expo Location
+
+
+
+🌍 Useful Resources
+
+https://reactnative.dev/
+
+https://docs.expo.dev/
+
+https://reactnavigation.org/
+
+https://docs.expo.dev/build/introduction/
+
+https://developer.android.com/
+
+🔮 Future Improvements
+
+Add editing and deleting journal entries
+
+Implement map preview instead of raw coordinates
+
+Add user authentication
+
+Improve UI styling and animations
+
+Sync data to a backend database
+
+Add search and filtering functionality
+
+🧠 Reflection
+
+This project strengthened my understanding of:
+
+Cross-platform development
+
+Handling device permissions
+
+State management in mobile applications
+
+Asynchronous programming in JavaScript
+
+Building production-ready APKs
+
+Developing this app helped me gain confidence in building complete mobile solutions from development to deployment.
